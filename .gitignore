@@ -1,0 +1,14 @@
+node_modules
+dist
+.env
+.env.*
+!.env.example
+token_cache.json
+rail_token_cache.json
+*.db
+*.sqlite
+*.p8
+*.pem
+*.log
+*.tsbuildinfo
+.DS_Store
